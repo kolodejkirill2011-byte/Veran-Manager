@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "functions": {
+    "api/admin-data.js": {
+      "runtime": "@vercel/node"
+    }
+  }
+}
